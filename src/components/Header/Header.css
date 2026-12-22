@@ -1,0 +1,142 @@
+.sb-header {
+  width: 100%;
+  background-color: #181818;
+  border-bottom: 1px solid #262626;
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  color: #ededed;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.sb-header-container {
+  max-width: 1280px;
+  height: 64px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left Side: Logo + Nav */
+.sb-header-left {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.sb-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.sb-logo-icon {
+  flex-shrink: 0;
+}
+
+.sb-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+/* Navigation Links */
+.sb-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.sb-nav-item-wrapper {
+  position: relative;
+}
+
+.sb-nav-button,
+.sb-nav-link {
+  background: transparent;
+  border: none;
+  padding: 6px 2px;
+  margin: 0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  color: #d4d4d4;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.sb-nav-button:hover,
+.sb-nav-link:hover {
+  color: #ffffff;
+}
+
+.sb-chevron {
+  color: #a3a3a3;
+  transition: transform 0.2s ease, color 0.15s ease;
+}
+
+.sb-nav-button:hover .sb-chevron {
+  color: #ffffff;
+}
+
+.sb-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+/* Right Side: Actions */
+.sb-header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.sb-btn-primary {
+  background-color: #24b47e;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  line-height: 1.2;
+  transition: background-color 0.15s ease;
+}
+
+.sb-btn-primary:hover {
+  background-color: #2cc58b;
+}
+
+.sb-btn-signin {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 4px;
+  line-height: 1.2;
+  transition: color 0.15s ease;
+}
+
+.sb-btn-signin:hover {
+  color: #3ecf8e;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sb-nav {
+    display: none;
+  }
+
+  .sb-header-container {
+    padding: 0 16px;
+  }
+}

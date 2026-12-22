@@ -1,0 +1,76 @@
+.sb-hero {
+  width: 100%;
+  background-color: #181818;
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 24px;
+  box-sizing: border-box;
+}
+
+.sb-hero-container {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sb-hero-title {
+  margin: 0 0 32px 0;
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.sb-hero-title-muted {
+  color: #a3a3a3;
+}
+
+.sb-hero-title-highlight {
+  color: #ffffff;
+}
+
+.sb-hero-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.sb-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #24b47e;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  line-height: 1.2;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.sb-hero-btn:hover {
+  background-color: #2cc58b;
+}
+
+.sb-hero-btn:active {
+  transform: translateY(1px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .sb-hero {
+    padding: 80px 16px;
+  }
+
+  .sb-hero-title {
+    font-size: 28px;
+  }
+}
