@@ -117,7 +117,6 @@ export const Footer: React.FC = () => {
                 <li><a href="#case-studies">Case Studies</a></li>
                 <li><a href="#system-status">System Status</a></li>
                 <li><a href="#terms">Terms of service</a></li>
-                <li><a href="#shaxriyor">It was made by Shaxriyor</a></li>
               </ul>
             </div>
 
